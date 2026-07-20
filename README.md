@@ -1,7 +1,7 @@
 # Hand Pose Estimation Lab Analysis
 
 ### 1. Hardware Profiling & Resource Metrics
-* Allocated Target Computing Device: Google Colab GPU (VRAM Used: 3.65G)
+* Allocated Target Computing Device: Google Colab GPU T4 (VRAM Used: 3.65G)
 * Configured Execution Batch Size: batch=16
 * Absolute Processing Duration Spent Per Epoch: ~9 minutes 5 seconds (Training) + 1 minute 18 seconds (Validation)
 
